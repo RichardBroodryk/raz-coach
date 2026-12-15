@@ -1,0 +1,123 @@
+import Link from "next/link";
+import PitchDiagram from "@/components/PitchDiagram";
+import { DRILLS, DRILL_MAP } from "@/data/drills";
+
+const FEATURES = [
+  { ico: "⚡", t: "A full session in 30 seconds", d: "Age group, numbers, focus — done. Warm-up to cool-down, timed to the minute, with water breaks and group sizes worked out." },
+  { ico: "🎬", t: "Every drill moves", d: "Animated pitch diagrams show exactly who runs where and when the ball goes. Pause, step through, or play in slow motion." },
+  { ico: "📱", t: "Pitch Mode", d: "Run training from your phone: big countdown clock, coaching cues read aloud, a beep at the end of each block, and the screen stays awake." },
+  { ico: "🛡️", t: "Safe by age", d: "Contact levels follow the age group — tag for minis, technique before speed for juniors — with safety notes on every contact drill." },
+  { ico: "🧠", t: "AI Coach", d: "Describe what went wrong at the weekend. Get the likely causes, a session to fix it, and a message for the parents." },
+  { ico: "📅", t: "Season planner & squad", d: "A phased plan for the whole block, attendance in two taps, and sessions that re-size to whoever turned up tonight." },
+];
+
+export default function Home() {
+  const hero = DRILL_MAP["3v2-overload"];
+  return (
+    <>
+      <section className="hero">
+        <div className="container hero-grid">
+          <div>
+            <span className="badge">FREE DURING BETA · RUGBY UNION</span>
+            <h1>
+              Tonight&apos;s training, <span>sorted in 30 seconds.</span>
+            </h1>
+            <p className="lead">
+              RAZ Coach builds a complete, age-safe rugby session for the players who actually turned up — with animated drills you can run straight from your phone.
+            </p>
+            <div className="btn-row">
+              <Link className="btn btn-gold" href="/build/">Build a free session</Link>
+              <Link className="btn btn-ghost" href="/drills/">See the drills</Link>
+            </div>
+            <p className="small" style={{ color: "#aebbe6", marginTop: 14 }}>No sign-up. Works offline at the field. {DRILLS.length} drills from U6 to senior.</p>
+          </div>
+          <div className="hero-card">
+            <PitchDiagram diagram={hero.diagram} controls={false} title={hero.name} />
+            <div className="cap">▶ {hero.name}: fix the defender, pass to the space.</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <h2 className="center">Built for the coach with 20 minutes to plan and 20 kids waiting</h2>
+          <p className="center muted" style={{ maxWidth: 680, margin: "0 auto 28px" }}>
+            Most coaches plan on the drive to the club. RAZ Coach turns that into a plan that looks like a pro made it.
+          </p>
+          <div className="grid-3">
+            {FEATURES.map((f) => (
+              <div key={f.t} className="feature">
+                <div className="ico">{f.ico}</div>
+                <h3>{f.t}</h3>
+                <p>{f.d}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section alt">
+        <div className="container grid-2" style={{ alignItems: "center" }}>
+          <div>
+            <h2>Three taps, then coach</h2>
+            <ol style={{ paddingLeft: 20, fontSize: "1.05rem" }}>
+              <li><strong>Pick</strong> the age group, numbers, focus and kit — even the weather.</li>
+              <li><strong>Tweak</strong> it: swap any drill, change minutes, re-size groups when three more arrive late.</li>
+              <li><strong>Press Pitch Mode</strong> and put your phone in your pocket. It counts you down and calls the cues.</li>
+            </ol>
+            <p className="muted">Share the plan to your assistant coaches&apos; WhatsApp in one tap, or print it for the clipboard.</p>
+            <Link className="btn btn-navy" href="/build/">Try it now</Link>
+          </div>
+          <div className="card">
+            <PitchDiagram diagram={DRILL_MAP["kneeling-tackle"].diagram} title="Kneeling tackle" />
+            <p className="small muted" style={{ margin: "8px 0 0" }}>Kneeling Tackle Technique — the safest first step into contact for U9s.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <h2 className="center">What you get that a drill PDF can&apos;t do</h2>
+          <div className="table-wrap" style={{ marginTop: 20 }}>
+            <table className="compare">
+              <thead>
+                <tr><th /><th>Drill PDFs & videos</th><th>Typical coaching apps</th><th>RAZ Coach</th></tr>
+              </thead>
+              <tbody>
+                {[
+                  ["Whole session planned for you, timed", "no", "some", "yes"],
+                  ["Groups sized to tonight's numbers", "no", "no", "yes"],
+                  ["Animated diagrams for every drill", "no", "some", "yes"],
+                  ["Contact level set by age group", "no", "some", "yes"],
+                  ["Runs the session for you (timer + voice)", "no", "no", "yes"],
+                  ["Fix-a-problem AI Coach", "no", "no", "yes"],
+                  ["Works offline at the field", "yes", "some", "yes"],
+                ].map(([f, a, b, c]) => (
+                  <tr key={f}>
+                    <td>{f}</td>
+                    {[a, b, c].map((v, i) => (
+                      <td key={i} className={v === "yes" ? "yes" : v === "no" ? "no" : ""}>{v === "yes" ? "✓" : v === "no" ? "—" : "Some"}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="section alt">
+        <div className="container center">
+          <h2>Founder offer: $29 for your first year</h2>
+          <p className="muted" style={{ maxWidth: 640, margin: "0 auto 20px" }}>
+            Everything is free while we&apos;re in beta. Become a founder member now to lock in Pro at $29 for your first year (then $49.99) and get first access to video match highlights when they land.
+          </p>
+          <div className="btn-row" style={{ justifyContent: "center" }}>
+            <Link className="btn btn-gold" href="/pricing/">See the founder offer</Link>
+            <Link className="btn btn-ghost" href="/coach/">Try the AI Coach</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
