@@ -18,12 +18,13 @@ export default function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
+            <img className="hero-logo" src="/brand/logo.png" alt="RAZ-Coach" width={1000} height={343} />
             <span className="badge">FREE DURING BETA · RUGBY UNION</span>
             <h1>
               Tonight&apos;s training, <span>sorted in 30 seconds.</span>
             </h1>
             <p className="lead">
-              RAZ Coach builds a complete, age-safe rugby session for the players who actually turned up — with animated drills you can run straight from your phone.
+              RAZ-Coach builds a complete, age-safe rugby session for the players who actually turned up — with animated drills you can run straight from your phone.
             </p>
             <div className="btn-row">
               <Link className="btn btn-gold" href="/build/">Build a free session</Link>
@@ -42,7 +43,7 @@ export default function Home() {
         <div className="container">
           <h2 className="center">Built for the coach with 20 minutes to plan and 20 kids waiting</h2>
           <p className="center muted" style={{ maxWidth: 680, margin: "0 auto 28px" }}>
-            Most coaches plan on the drive to the club. RAZ Coach turns that into a plan that looks like a pro made it.
+            Most coaches plan on the drive to the club. RAZ-Coach turns that into a plan that looks like a pro made it.
           </p>
           <div className="grid-3">
             {FEATURES.map((f) => (
@@ -81,7 +82,7 @@ export default function Home() {
           <div className="table-wrap" style={{ marginTop: 20 }}>
             <table className="compare">
               <thead>
-                <tr><th /><th>Drill PDFs & videos</th><th>Typical coaching apps</th><th>RAZ Coach</th></tr>
+                <tr><th /><th>Drill PDFs & videos</th><th>Typical coaching apps</th><th>RAZ-Coach</th></tr>
               </thead>
               <tbody>
                 {[

@@ -4,8 +4,8 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "RAZ Coach — rugby sessions, sorted",
-    short_name: "RAZ Coach",
+    name: "RAZ-Coach — rugby sessions, sorted",
+    short_name: "RAZ-Coach",
     description: "Build rugby training sessions in seconds and run them from your phone.",
     start_url: "/build/",
     display: "standalone",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Privacy, terms & refunds", description: "How RAZ Coach handles your data, the terms of use and our refund policy." };
+export const metadata: Metadata = { title: "Privacy, terms & refunds", description: "How RAZ-Coach handles your data, the terms of use and our refund policy." };
 
 export default function LegalPage() {
   return (
@@ -23,12 +23,12 @@ export default function LegalPage() {
         <p>Payments are handled by Paddle, our merchant of record, under their privacy policy. We receive your email address and subscription status.</p>
         <h2>Terms of use</h2>
         <p>
-          RAZ Coach gives coaching guidance. You are responsible for the safety of your players: follow your union&apos;s age-grade regulations, tackle-height law and
+          RAZ-Coach gives coaching guidance. You are responsible for the safety of your players: follow your union&apos;s age-grade regulations, tackle-height law and
           concussion protocols, check the playing surface, and match players by size and experience. Stop any activity that isn&apos;t safe.
         </p>
-        <p>Drills, diagrams and text are © RAZ Coach. You may print and share sessions for your own team and club.</p>
+        <p>Drills, diagrams and text are © RAZ-Coach. You may print and share sessions for your own team and club.</p>
         <h2>Refunds</h2>
-        <p>If RAZ Coach isn&apos;t for you, contact us within 14 days of paying for a full refund. Paddle processes refunds to your original payment method.</p>
+        <p>If RAZ-Coach isn&apos;t for you, contact us within 14 days of paying for a full refund. Paddle processes refunds to your original payment method.</p>
         {site.email && (
           <>
             <h2>Contact</h2>

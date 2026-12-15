@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description: site.description,
   manifest: "/manifest.webmanifest",
   openGraph: { type: "website", siteName: site.name, title: `${site.name} — ${site.tagline}`, description: site.description, url: site.url },
+  twitter: { card: "summary_large_image" },
   appleWebApp: { capable: true, title: site.name, statusBarStyle: "black-translucent" },
 };
 
@@ -29,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="site-footer">
           <div className="container footer-grid">
             <div>
-              <h4>RAZ Coach</h4>
+              <h4>RAZ-Coach</h4>
               <p>
                 Rugby sessions, sorted — for the coaches who give up their evenings and weekends. Part of the Rugby Anthem Zone family, alongside{" "}
                 <a href="https://www.t-raz.co.za">T-RAZ</a>.

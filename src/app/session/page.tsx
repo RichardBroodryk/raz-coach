@@ -4,7 +4,7 @@ import SessionLoader from "@/components/SessionLoader";
 
 export const metadata: Metadata = {
   title: "Training session",
-  description: "A rugby training session shared from RAZ Coach — open it in Pitch Mode on your phone.",
+  description: "A rugby training session shared from RAZ-Coach — open it in Pitch Mode on your phone.",
   robots: { index: false },
 };
 

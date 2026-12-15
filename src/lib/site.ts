@@ -1,9 +1,9 @@
 export const site = {
-  name: "RAZ Coach",
+  name: "RAZ-Coach",
   tagline: "Every session, sorted.",
   description:
     "Build a complete rugby training session in 30 seconds: animated drill diagrams, age-grade safe contact levels, Pitch Mode with voice cues, a season planner and squad tracker. Built for volunteer and club coaches.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://raz-coach.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://raz-coach.co.za",
   /** public contact address; set NEXT_PUBLIC_CONTACT_EMAIL in Vercel */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
   tiktokUrl: "https://www.tiktok.com/@raz69148",

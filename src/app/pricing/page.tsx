@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Pricing — free during beta, founder offer $29",
-  description: "RAZ Coach is free during beta. Founder members lock in Pro for $29 for the first year (then $49.99 a year).",
+  description: "RAZ-Coach is free during beta. Founder members lock in Pro for $29 for the first year (then $49.99 a year).",
 };
 
 export default function PricingPage() {

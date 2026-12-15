@@ -40,7 +40,7 @@ export default function Checkout({ priceId, label, className }: { priceId?: stri
 
   if (!TOKEN || !priceId) {
     if (site.email) {
-      const href = `mailto:${site.email}?subject=${encodeURIComponent("RAZ Coach founder list")}`;
+      const href = `mailto:${site.email}?subject=${encodeURIComponent("RAZ-Coach founder list")}`;
       return (
         <a className={className} href={href}>
           Join the founder list

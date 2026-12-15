@@ -68,7 +68,7 @@ export default function SessionView({ session, onChange, onShuffle }: Props) {
   };
 
   const share = async () => {
-    const text = `${session.title} — rugby session from RAZ Coach`;
+    const text = `${session.title} — rugby session from RAZ-Coach`;
     try {
       if (navigator.share) {
         await navigator.share({ title: session.title, text, url: shareUrl });

@@ -1,4 +1,4 @@
-// RAZ Coach service worker: network first, fall back to cache so sessions open at the field.
+// RAZ-Coach service worker: network first, fall back to cache so sessions open at the field.
 const CACHE = "raz-coach-v1";
 const CORE = ["/", "/build/", "/drills/", "/session/", "/season/", "/squad/"];
 

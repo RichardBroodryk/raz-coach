@@ -17,11 +17,7 @@ export default function Header() {
     <header className="site-header">
       <div className="container bar">
         <Link href="/" className="brand" onClick={() => setOpen(false)}>
-          <span className="brand-mark">RC</span>
-          <span>
-            RAZ Coach
-            <small>Every session, sorted.</small>
-          </span>
+          <img className="brand-logo" src="/brand/logo-header.png" alt="RAZ-Coach: rugby union training application" width={440} height={151} />
         </Link>
         <button className="nav-toggle" aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen((o) => !o)}>
           Menu

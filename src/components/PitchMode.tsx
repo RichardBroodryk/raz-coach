@@ -166,7 +166,7 @@ export default function PitchMode({ session, onClose }: { session: Session; onCl
     return (
       <div className="pm" role="dialog" aria-label="Session complete">
         <div className="pm-top">
-          <span className="title">RAZ Coach · Pitch Mode</span>
+          <span className="title">RAZ-Coach · Pitch Mode</span>
           <span className="grow" />
           <button className="pm-toggle" onClick={onClose}>
             Close
