@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 Rugby sessions, sorted — for the coaches who give up their evenings and weekends. Part of the Rugby Anthem Zone family, alongside{" "}
                 <a href="https://www.t-raz.co.za">T-RAZ</a>.
               </p>
+              <p className="small">© {new Date().getFullYear()} The Rugby Anthem Zone. All rights reserved.</p>
               <p className="small">
                 Drills and safety notes are guidance only. Always follow your union&apos;s age-grade regulations and use your own judgement on the day.
               </p>

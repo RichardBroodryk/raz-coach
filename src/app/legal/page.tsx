@@ -9,7 +9,7 @@ export default function LegalPage() {
       <div className="page-head">
         <div className="container">
           <h1>Privacy, terms & refunds</h1>
-          <p>Plain English. Last updated December 2026.</p>
+          <p>Plain English. Last updated December 2026. RAZ-Coach is a product of The Rugby Anthem Zone.</p>
         </div>
       </div>
       <div className="container card" style={{ margin: "28px auto 60px", maxWidth: 820 }}>
@@ -20,7 +20,7 @@ export default function LegalPage() {
           don&apos;t include players&apos; names or health details.
         </p>
         <p>If you use &ldquo;Use my forecast&rdquo;, your approximate location is sent to Open-Meteo to fetch the weather. We don&apos;t store it.</p>
-        <p>Payments are handled by Paddle, our merchant of record, under their privacy policy. We receive your email address and subscription status.</p>
+        <p>Payments are handled by our payment partner, who acts as merchant of record, under their own privacy policy. We receive your email address and subscription status.</p>
         <h2>Terms of use</h2>
         <p>
           RAZ-Coach gives coaching guidance. You are responsible for the safety of your players: follow your union&apos;s age-grade regulations, tackle-height law and
@@ -28,7 +28,7 @@ export default function LegalPage() {
         </p>
         <p>Drills, diagrams and text are © RAZ-Coach. You may print and share sessions for your own team and club.</p>
         <h2>Refunds</h2>
-        <p>If RAZ-Coach isn&apos;t for you, contact us within 14 days of paying for a full refund. Paddle processes refunds to your original payment method.</p>
+        <p>If RAZ-Coach isn&apos;t for you, contact us within 14 days of paying for a full refund. Refunds go back to your original payment method.</p>
         {site.email && (
           <>
             <h2>Contact</h2>

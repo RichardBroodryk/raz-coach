@@ -65,7 +65,7 @@ export default function PricingPage() {
           </div>
         </div>
         <p className="small muted center" style={{ marginTop: 20 }}>
-          Prices in US dollars; local taxes may apply at checkout. Payments are processed by Paddle, our merchant of record.
+          Prices in US dollars; local taxes may apply at checkout. Payments are processed securely by our payment partner, who acts as merchant of record.
           {site.email && (
             <>
               {" "}
