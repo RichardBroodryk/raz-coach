@@ -111,7 +111,7 @@ export default function Home() {
         <div className="container center">
           <h2>Founder offer: $29 for your first year</h2>
           <p className="muted" style={{ maxWidth: 640, margin: "0 auto 20px" }}>
-            Everything is free while we&apos;re in beta. Become a founder member now to lock in Pro at $29 for your first year (then $49.99) and get first access to video match highlights when they land.
+            Everything is free while we&apos;re in beta. Become a founder member now to lock in Pro at $29 for your first year (then $49.99) — and get a vote on what we build next.
           </p>
           <div className="btn-row" style={{ justifyContent: "center" }}>
             <Link className="btn btn-gold" href="/pricing/">See the founder offer</Link>

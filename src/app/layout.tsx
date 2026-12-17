@@ -53,6 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <h4>About</h4>
               <ul>
                 <li><Link href="/pricing/">Pricing</Link></li>
+                <li><Link href="/founders/">Founders&apos; wall</Link></li>
                 <li><Link href="/legal/">Privacy & terms</Link></li>
                 <li><a href={site.tiktokUrl}>Follow us on TikTok</a></li>
                 {site.email && <li><a href={`mailto:${site.email}`}>Contact</a></li>}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Checkout from "@/components/Checkout";
 import { site } from "@/lib/site";
+import { ROADMAP } from "@/data/roadmap";
 
 export const metadata: Metadata = {
   title: "Pricing — free during beta, founder offer $29",
@@ -43,9 +44,10 @@ export default function PricingPage() {
             <ul>
               <li>Everything in Pro when the beta ends</li>
               <li>Unlimited AI Coach sessions</li>
-              <li>First access to video match highlights</li>
-              <li>Your name on the founders&apos; wall (optional)</li>
-              <li>A say in which drills we build next</li>
+              <li>
+                Your name on the <Link href="/founders/">founders&apos; wall</Link> (optional)
+              </li>
+              <li>A vote on what we build next</li>
             </ul>
             <Checkout href={site.checkout.founder} label="Become a founder — $29" className="btn btn-gold" />
           </div>
@@ -73,6 +75,23 @@ export default function PricingPage() {
             </>
           )}
         </p>
+        <section className="roadmap">
+          <h2>Coming next — founders vote</h2>
+          <p className="muted">Ideas we&apos;re weighing up. None of these are included in any plan yet — founders vote on what gets built first.</p>
+          <div className="roadmap-grid">
+            {ROADMAP.map((r) => (
+              <div key={r.id} className="roadmap-item">
+                <strong>{r.title}</strong>
+                <p className="small">{r.text}</p>
+                {site.email && (
+                  <a className="btn btn-ghost btn-sm" href={`mailto:${site.email}?subject=${encodeURIComponent(`Vote: ${r.title}`)}`}>
+                    Vote for this
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </>
   );
