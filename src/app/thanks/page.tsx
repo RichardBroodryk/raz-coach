@@ -29,6 +29,21 @@ export default function ThanksPage() {
           <Link className="btn btn-ghost" href="/coach/">Try the AI Coach</Link>
         </div>
         {site.email && (
+          <div className="notice info" style={{ marginTop: 22 }}>
+            <strong>Founder? Get your name on the wall.</strong>
+            <p style={{ margin: "6px 0 10px" }}>
+              Tell us your first name and club (for example &ldquo;Sam – Bath RFC U10s&rdquo;) and we&apos;ll add you to the{" "}
+              <Link href="/founders/">founders&apos; wall</Link>. Completely optional.
+            </p>
+            <a
+              className="btn btn-navy btn-sm"
+              href={`mailto:${site.email}?subject=${encodeURIComponent("Founders' wall")}&body=${encodeURIComponent("First name:\nClub / team:\nCountry:\n")}`}
+            >
+              Add me to the founders&apos; wall
+            </a>
+          </div>
+        )}
+        {site.email && (
           <p className="small muted" style={{ marginTop: 18 }}>
             Questions? Email <a href={`mailto:${site.email}`}>{site.email}</a>.
           </p>
