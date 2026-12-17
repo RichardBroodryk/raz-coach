@@ -47,21 +47,21 @@ export default function PricingPage() {
               <li>Your name on the founders&apos; wall (optional)</li>
               <li>A say in which drills we build next</li>
             </ul>
-            <Checkout priceId={process.env.NEXT_PUBLIC_PADDLE_PRICE_FOUNDER} label="Become a founder — $29" className="btn btn-gold" />
+            <Checkout href={site.checkout.founder} label="Become a founder — $29" className="btn btn-gold" />
           </div>
           <div className="price">
             <h3>Pro</h3>
             <div className="amount">
               $49.99 <small>/ year</small>
             </div>
-            <p className="muted">From the end of the beta.</p>
+            <p className="muted">Full access, billed yearly. Cancel any time.</p>
             <ul>
               <li>Season planner and squad tracker</li>
               <li>Unlimited saved sessions</li>
               <li>Unlimited AI Coach</li>
               <li>New drills every month</li>
             </ul>
-            <Checkout priceId={process.env.NEXT_PUBLIC_PADDLE_PRICE_PRO} label="Go Pro — $49.99/yr" className="btn btn-navy" />
+            <Checkout href={site.checkout.pro} label="Go Pro — $49.99/yr" className="btn btn-navy" />
           </div>
         </div>
         <p className="small muted center" style={{ marginTop: 20 }}>

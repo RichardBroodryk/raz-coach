@@ -6,5 +6,10 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.raz-coach.co.za",
   /** public contact address; set NEXT_PUBLIC_CONTACT_EMAIL in Vercel */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "",
+  /** hosted Polar checkout links */
+  checkout: {
+    founder: "https://buy.polar.sh/polar_cl_mTyaEaErTRxoF2Jm8qhoSmRi8cd23e9zwOyZ02NhE3D",
+    pro: "https://buy.polar.sh/polar_cl_TXRuVQZCKicW6Qkj2mfGOzcVWBD2cgDJ1AIQC4YzDvW",
+  },
   tiktokUrl: "https://www.tiktok.com/@raz69148",
 };
