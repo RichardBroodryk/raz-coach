@@ -32,7 +32,7 @@ export default function LegalPage() {
         </p>
         <p>Drills, diagrams and text are © RAZ-Coach. You may print and share sessions for your own team and club.</p>
         <p>
-          The free trial lasts 7 days, with one trial per person. After that the app locks until you buy full access, which is {site.price} a year and renews yearly until you
+          The free trial lasts 7 days, with one trial per person. After that the app locks until you buy full access, which is {site.price} for the first year. It then renews at {site.renewalPrice} a year until you
           cancel.
         </p>
         <h2>Refunds</h2>

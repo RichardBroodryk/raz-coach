@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Start your free week",
-  description: `Use everything in RAZ-Coach free for ${TRIAL_DAYS} days, then ${site.price} a year. No card needed to start.`,
+  description: `Use everything in RAZ-Coach free for ${TRIAL_DAYS} days, then ${site.price} for the first year and ${site.renewalPrice} a year after that. No card needed to start.`,
 };
 
 export default async function StartPage({ searchParams }: { searchParams: Promise<{ next?: string | string[] }> }) {
@@ -23,15 +23,15 @@ export default async function StartPage({ searchParams }: { searchParams: Promis
           <h1>{ended ? "Your free week has ended" : "Start your free week"}</h1>
           <p>
             {ended
-              ? `Get full access for ${site.price} a year. The sessions, season plan and squad you saved are still on this device.`
-              : `Everything in RAZ-Coach, free for ${TRIAL_DAYS} days. No card needed. After that it's ${site.price} a year.`}
+              ? `Get full access for ${site.price} for your first year, then ${site.renewalPrice} a year. The sessions, season plan and squad you saved are still on this device.`
+              : `Everything in RAZ-Coach, free for ${TRIAL_DAYS} days. No card needed. After that it's ${site.price} for your first year, then ${site.renewalPrice} a year.`}
           </p>
         </div>
       </div>
       <div className="container card" style={{ margin: "28px auto 60px", maxWidth: 560 }}>
         {ended && (
           <>
-            <a className="btn btn-gold" href="/api/checkout/">Get full access: {site.price} a year</a>
+            <a className="btn btn-gold" href="/api/checkout/">Get full access: {site.price} first year</a>
             <hr style={{ margin: "24px 0", border: 0, borderTop: "1px solid var(--line)" }} />
             <h2>Already paid?</h2>
             <p className="muted">Enter the email you paid with.</p>

@@ -110,9 +110,9 @@ export default function Home() {
 
       <section className="section alt">
         <div className="container center">
-          <h2>Free for 7 days, then {site.price} a year</h2>
+          <h2>Free for 7 days, then {site.price} for your first year</h2>
           <p className="muted" style={{ maxWidth: 640, margin: "0 auto 20px" }}>
-            Try everything for a week with just your email. No card needed. After 7 days the app locks until you choose full access.
+            Try everything for a week with just your email. No card needed. After 7 days the app locks until you choose full access. From the second year it&apos;s {site.renewalPrice} a year.
           </p>
           <div className="btn-row" style={{ justifyContent: "center" }}>
             <Link className="btn btn-gold" href="/start/">Start your free week</Link>

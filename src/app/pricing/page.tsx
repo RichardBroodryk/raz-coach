@@ -4,8 +4,8 @@ import { site } from "@/lib/site";
 import { ROADMAP } from "@/data/roadmap";
 
 export const metadata: Metadata = {
-  title: `Pricing: free for 7 days, then ${site.price} a year`,
-  description: `Try everything in RAZ-Coach free for 7 days with no card. After that it is ${site.price} a year.`,
+  title: `Pricing: free for 7 days, then ${site.price} for the first year`,
+  description: `Try everything in RAZ-Coach free for 7 days with no card. After that it is ${site.price} for the first year, then ${site.renewalPrice} a year.`,
 };
 
 export default function PricingPage() {
@@ -14,7 +14,7 @@ export default function PricingPage() {
       <div className="page-head">
         <div className="container">
           <h1>Simple pricing</h1>
-          <p>Free for 7 days, then {site.price} a year. One plan, everything included.</p>
+          <p>Free for 7 days, then {site.price} for your first year. One plan, everything included.</p>
         </div>
       </div>
       <div className="container" style={{ padding: "34px 20px 60px" }}>
@@ -35,9 +35,9 @@ export default function PricingPage() {
             <span className="tag">FULL ACCESS</span>
             <h3>RAZ-Coach</h3>
             <div className="amount">
-              {site.price} <small>/ year</small>
+              {site.price} <small>first year</small>
             </div>
-            <p className="muted">Billed yearly. Cancel any time.</p>
+            <p className="muted">Then {site.renewalPrice} a year. Cancel any time.</p>
             <ul>
               <li>Session builder for every age group</li>
               <li>Full drill library with animated diagrams</li>
