@@ -1,4 +1,4 @@
-/** Ideas founders vote on. Nothing here is promised or included in any plan yet. */
+/** Ideas coaches vote on. Nothing here is promised or included in any plan yet. */
 export const ROADMAP = [
   { id: "video", title: "Video match highlights", text: "Upload match video and get clips of tries, tackles and line breaks, per player." },
   { id: "club", title: "Club licence", text: "One plan for every coach in your club, with shared sessions and a club drill library." },
