@@ -7,7 +7,7 @@ export const site = {
   /** public contact address; set NEXT_PUBLIC_CONTACT_EMAIL in Vercel */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "support@raz-coach.co.za",
   /** shown on the site; must match the Polar product and first-year discount behind POLAR_CHECKOUT_LINK */
-  price: "$29.99",
+  price: "$29",
   renewalPrice: "$49.99",
   tiktokUrl: "https://www.tiktok.com/@raz69148",
 };
